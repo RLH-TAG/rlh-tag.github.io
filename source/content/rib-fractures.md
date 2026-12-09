@@ -92,6 +92,7 @@ Use a nerve catheter set you are most familiar with. Below is a diagram of a Paj
 <ul><li>Catheter- they have an internal metal stylet that should be removed after insertion</li><li>Echogenic tuohy needle with extension- use a 20ml syringe for loss of resistance to avoid wasting local</li><li>Anchoring device- Filter fits on here-it is best to fit prior to placing on dermis</li><li>The catheter is designed to curl at the end to avoid migration</li><li>Filter</li><li>Adapter-make sure catheter is firmly pushed in before clipping shut</li></ul>
 </details>
 
+### Paravertebral Block
 
 - These may be done US guided or US assisted to premark skin over the point of the transverse process
 - Often these patients have disrupted anatomy (haematoma/surgical emphysema) and US images may be substandard
