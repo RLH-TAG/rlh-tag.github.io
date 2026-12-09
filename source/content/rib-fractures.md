@@ -99,10 +99,6 @@ Use a nerve catheter set you are most familiar with. Below is a diagram of a Paj
 - If catheter does not thread you may still be partially on the costotransverse ligament, advance a few MM
 - Do not thread more than 5cm into the space
 
-> - **Most peripheral nerve blocks (inc. SAP, ESP, rectus sheath) are better managed by intermittent boluses**, rather than **with a continuous infusion.**
-> - **Note**: pumps available at RLH have programmes that allow delivery of a variation of infusions (continuous, intermittent bolus, background + intermittent bolus).
-> - Be cautious when siting two catheters so as to not exceed maximum dose of LA.
-
 ### Serratus Plane Block
 
 - These fascial plane blocks are ideal for anterior and lateral fractures particularly for immobilised patients with spinal precautions.
@@ -115,3 +111,7 @@ Use a nerve catheter set you are most familiar with. Below is a diagram of a Paj
 - Appropriate for posterior, lateral and anterior fractures.
 - May have a place where contraindication to other block options exists.
 - Current evidence suggests it is a relatively safe intervention with low complication rates.
+
+> - **Most peripheral nerve blocks (inc. SAP, ESP, rectus sheath) are better managed by intermittent boluses**, rather than **with a continuous infusion.**
+> - **Note**: pumps available at RLH have programmes that allow delivery of a variation of infusions (continuous, intermittent bolus, background + intermittent bolus).
+> - Be cautious when siting two catheters so as to not exceed maximum dose of LA.
